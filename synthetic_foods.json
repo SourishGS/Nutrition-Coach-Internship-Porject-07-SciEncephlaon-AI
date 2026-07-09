@@ -1,0 +1,42 @@
+{
+  "_meta": {
+    "schema": "values are per 100 g of food, as eaten",
+    "source": "illustrative values inspired by USDA FoodData Central — not personalized medical advice, not a diet plan",
+    "fields": ["kcal", "protein_g", "carbs_g", "fat_g", "fiber_g", "sugar_g", "sodium_mg"],
+    "seed": 42
+  },
+  "foods": {
+    "chicken breast": {"kcal": 165, "protein_g": 31.0, "carbs_g": 0.0,  "fat_g": 3.6,  "fiber_g": 0.0, "sugar_g": 0.0, "sodium_mg": 74},
+    "salmon":         {"kcal": 208, "protein_g": 20.0, "carbs_g": 0.0,  "fat_g": 13.0, "fiber_g": 0.0, "sugar_g": 0.0, "sodium_mg": 59},
+    "tofu":           {"kcal": 76,  "protein_g": 8.0,  "carbs_g": 1.9,  "fat_g": 4.8,  "fiber_g": 0.3, "sugar_g": 0.7, "sodium_mg": 7},
+    "egg":            {"kcal": 155, "protein_g": 13.0, "carbs_g": 1.1,  "fat_g": 11.0, "fiber_g": 0.0, "sugar_g": 1.1, "sodium_mg": 124},
+    "greek yogurt":   {"kcal": 59,  "protein_g": 10.0, "carbs_g": 3.6,  "fat_g": 0.4,  "fiber_g": 0.0, "sugar_g": 3.2, "sodium_mg": 36},
+    "milk":           {"kcal": 60,  "protein_g": 3.2,  "carbs_g": 5.0,  "fat_g": 3.3,  "fiber_g": 0.0, "sugar_g": 5.0, "sodium_mg": 44},
+    "cheddar cheese": {"kcal": 403, "protein_g": 25.0, "carbs_g": 1.3,  "fat_g": 33.0, "fiber_g": 0.0, "sugar_g": 0.5, "sodium_mg": 621},
+    "white rice":     {"kcal": 130, "protein_g": 2.4,  "carbs_g": 28.0, "fat_g": 0.3,  "fiber_g": 0.4, "sugar_g": 0.1, "sodium_mg": 1},
+    "brown rice":     {"kcal": 123, "protein_g": 2.7,  "carbs_g": 25.0, "fat_g": 1.0,  "fiber_g": 1.6, "sugar_g": 0.4, "sodium_mg": 4},
+    "oatmeal":        {"kcal": 71,  "protein_g": 2.5,  "carbs_g": 12.0, "fat_g": 1.5,  "fiber_g": 1.7, "sugar_g": 0.3, "sodium_mg": 4},
+    "whole wheat bread": {"kcal": 247, "protein_g": 13.0, "carbs_g": 41.0, "fat_g": 3.4, "fiber_g": 7.0, "sugar_g": 5.7, "sodium_mg": 472},
+    "white bread":    {"kcal": 265, "protein_g": 9.0,  "carbs_g": 49.0, "fat_g": 3.2,  "fiber_g": 2.7, "sugar_g": 5.0, "sodium_mg": 491},
+    "pasta cooked":   {"kcal": 158, "protein_g": 5.8,  "carbs_g": 31.0, "fat_g": 0.9,  "fiber_g": 1.8, "sugar_g": 0.6, "sodium_mg": 1},
+    "potato":         {"kcal": 77,  "protein_g": 2.0,  "carbs_g": 17.0, "fat_g": 0.1,  "fiber_g": 2.2, "sugar_g": 0.8, "sodium_mg": 6},
+    "sweet potato":   {"kcal": 86,  "protein_g": 1.6,  "carbs_g": 20.0, "fat_g": 0.1,  "fiber_g": 3.0, "sugar_g": 4.2, "sodium_mg": 55},
+    "banana":         {"kcal": 89,  "protein_g": 1.1,  "carbs_g": 23.0, "fat_g": 0.3,  "fiber_g": 2.6, "sugar_g": 12.0,"sodium_mg": 1},
+    "apple":          {"kcal": 52,  "protein_g": 0.3,  "carbs_g": 14.0, "fat_g": 0.2,  "fiber_g": 2.4, "sugar_g": 10.0,"sodium_mg": 1},
+    "blueberries":    {"kcal": 57,  "protein_g": 0.7,  "carbs_g": 14.0, "fat_g": 0.3,  "fiber_g": 2.4, "sugar_g": 10.0,"sodium_mg": 1},
+    "broccoli":       {"kcal": 34,  "protein_g": 2.8,  "carbs_g": 7.0,  "fat_g": 0.4,  "fiber_g": 2.6, "sugar_g": 1.7, "sodium_mg": 33},
+    "spinach":        {"kcal": 23,  "protein_g": 2.9,  "carbs_g": 3.6,  "fat_g": 0.4,  "fiber_g": 2.2, "sugar_g": 0.4, "sodium_mg": 79},
+    "carrot":         {"kcal": 41,  "protein_g": 0.9,  "carbs_g": 10.0, "fat_g": 0.2,  "fiber_g": 2.8, "sugar_g": 4.7, "sodium_mg": 69},
+    "avocado":        {"kcal": 160, "protein_g": 2.0,  "carbs_g": 9.0,  "fat_g": 15.0, "fiber_g": 7.0, "sugar_g": 0.7, "sodium_mg": 7},
+    "olive oil":      {"kcal": 884, "protein_g": 0.0,  "carbs_g": 0.0,  "fat_g": 100.0,"fiber_g": 0.0, "sugar_g": 0.0, "sodium_mg": 2},
+    "peanut butter":  {"kcal": 588, "protein_g": 25.0, "carbs_g": 20.0, "fat_g": 50.0, "fiber_g": 6.0, "sugar_g": 9.0, "sodium_mg": 17},
+    "almonds":        {"kcal": 579, "protein_g": 21.0, "carbs_g": 22.0, "fat_g": 50.0, "fiber_g": 12.0,"sugar_g": 4.4, "sodium_mg": 1},
+    "black beans":    {"kcal": 132, "protein_g": 8.9,  "carbs_g": 24.0, "fat_g": 0.5,  "fiber_g": 8.7, "sugar_g": 0.3, "sodium_mg": 1},
+    "lentils":        {"kcal": 116, "protein_g": 9.0,  "carbs_g": 20.0, "fat_g": 0.4,  "fiber_g": 7.9, "sugar_g": 1.8, "sodium_mg": 2},
+    "pizza":          {"kcal": 266, "protein_g": 11.0, "carbs_g": 33.0, "fat_g": 10.0, "fiber_g": 2.3, "sugar_g": 3.6, "sodium_mg": 598},
+    "cheeseburger":   {"kcal": 295, "protein_g": 15.0, "carbs_g": 27.0, "fat_g": 14.0, "fiber_g": 1.5, "sugar_g": 5.0, "sodium_mg": 451},
+    "french fries":   {"kcal": 312, "protein_g": 3.4,  "carbs_g": 41.0, "fat_g": 15.0, "fiber_g": 3.8, "sugar_g": 0.3, "sodium_mg": 210},
+    "soda":           {"kcal": 41,  "protein_g": 0.0,  "carbs_g": 11.0, "fat_g": 0.0,  "fiber_g": 0.0, "sugar_g": 10.0,"sodium_mg": 4},
+    "orange juice":   {"kcal": 45,  "protein_g": 0.7,  "carbs_g": 10.0, "fat_g": 0.2,  "fiber_g": 0.2, "sugar_g": 8.4, "sodium_mg": 1}
+  }
+}
